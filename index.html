@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meow — 记一笔，就轻松一点。</title>
+  <meta name="description" content="轻量记账，清晰分类，自动图表。用更轻松的方式看清自己的钱，让记账也可以很治愈。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="Meow 首页">
+        <span class="logo-icon" aria-hidden="true">🐾</span>
+        <span class="logo-text">Meow</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#different">为什么是 Meow</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <a href="#cta" class="btn btn-primary btn-sm">免费开始记账</a>
+      <button type="button" class="menu-toggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-drawer" aria-hidden="true">
+      <a href="#features">功能</a>
+      <a href="#different">为什么是 Meow</a>
+      <a href="#faq">常见问题</a>
+      <a href="#cta" class="btn btn-primary">免费开始记账</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-badge">轻量记账 · 清晰可控</p>
+        <h1 id="hero-title" class="hero-title">记一笔，就轻松一点。</h1>
+        <p class="hero-subtitle">几秒记一笔，收支清晰、预算可控，让花钱这件事不再让人焦虑。</p>
+        <div class="hero-cta">
+          <a href="#cta" class="btn btn-primary btn-lg">免费开始记账</a>
+          <a href="#features" class="btn btn-ghost btn-lg">了解功能</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card hero-card-1">
+          <span class="hero-card-label">餐饮</span>
+          <span class="hero-card-amount">- 32</span>
+        </div>
+        <div class="hero-card hero-card-2">
+          <span class="hero-card-label">交通</span>
+          <span class="hero-card-amount">- 6</span>
+        </div>
+        <div class="hero-card hero-card-3">
+          <span class="hero-card-label">收入</span>
+          <span class="hero-card-amount">+ 500</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-prop" id="value" aria-labelledby="value-title">
+      <div class="container">
+        <h2 id="value-title" class="section-title">为什么选 Meow？</h2>
+        <p class="section-subtitle">你需要一个更轻松的记账方式</p>
+        <ul class="value-grid">
+          <li class="value-card">
+            <span class="value-icon" aria-hidden="true">⚡</span>
+            <h3>记一笔，只要几秒</h3>
+            <p>不用填表格、不用算公式，打开就能记，记完就能关。</p>
+          </li>
+          <li class="value-card">
+            <span class="value-icon" aria-hidden="true">📊</span>
+            <h3>钱花哪儿，一眼看清</h3>
+            <p>分类清晰、图表自动生成，消费习惯一目了然。</p>
+          </li>
+          <li class="value-card">
+            <span class="value-icon" aria-hidden="true">🔔</span>
+            <h3>预算提醒，少一点冲动</h3>
+            <p>设置预算，超支前温柔提醒，花钱更有数。</p>
+          </li>
+          <li class="value-card">
+            <span class="value-icon" aria-hidden="true">✨</span>
+            <h3>界面简洁治愈</h3>
+            <p>没有密密麻麻的数字压迫感，记账也可以很放松。</p>
+          </li>
+          <li class="value-card">
+            <span class="value-icon" aria-hidden="true">🔒</span>
+            <h3>数据只属于你</h3>
+            <p>本地优先、隐私友好，你的账本只在你手里。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title" class="section-title">简单好用，该有的都有</h2>
+        <p class="section-subtitle">记、看、控，一步到位</p>
+        <ul class="features-list">
+          <li class="feature-item">
+            <div class="feature-content">
+              <h3>快速记账</h3>
+              <p class="feature-desc">选分类、填金额，几秒完成一笔。</p>
+              <p class="feature-benefit">不打断生活节奏，习惯更容易坚持。</p>
+            </div>
+            <div class="feature-visual feature-visual-1" aria-hidden="true"></div>
+          </li>
+          <li class="feature-item feature-item-reverse">
+            <div class="feature-content">
+              <h3>清晰分类</h3>
+              <p class="feature-desc">收支自动归类，支持自定义标签。</p>
+              <p class="feature-benefit">月底不用翻记录，钱花哪儿一眼就懂。</p>
+            </div>
+            <div class="feature-visual feature-visual-2" aria-hidden="true"></div>
+          </li>
+          <li class="feature-item">
+            <div class="feature-content">
+              <h3>自动图表</h3>
+              <p class="feature-desc">按周 / 月自动生成趋势与占比。</p>
+              <p class="feature-benefit">消费习惯可视化，复盘更轻松。</p>
+            </div>
+            <div class="feature-visual feature-visual-3" aria-hidden="true"></div>
+          </li>
+          <li class="feature-item feature-item-reverse">
+            <div class="feature-content">
+              <h3>预算提醒</h3>
+              <p class="feature-desc">设定月度预算，超支前友好提醒。</p>
+              <p class="feature-benefit">减少冲动消费，花钱更有掌控感。</p>
+            </div>
+            <div class="feature-visual feature-visual-4" aria-hidden="true"></div>
+          </li>
+          <li class="feature-item">
+            <div class="feature-content">
+              <h3>数据安全</h3>
+              <p class="feature-desc">本地存储优先，隐私不交给云端。</p>
+              <p class="feature-benefit">账本只属于你，用着更安心。</p>
+            </div>
+            <div class="feature-visual feature-visual-5" aria-hidden="true"></div>
+          </li>
+          <li class="feature-item feature-item-reverse">
+            <div class="feature-content">
+              <h3>简洁界面</h3>
+              <p class="feature-desc">干净、治愈的视觉与动效。</p>
+              <p class="feature-benefit">记账不是负担，而是一点小确幸。</p>
+            </div>
+            <div class="feature-visual feature-visual-6" aria-hidden="true"></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="different" id="different" aria-labelledby="different-title">
+      <div class="container">
+        <h2 id="different-title" class="section-title">Meow 有什么不一样？</h2>
+        <p class="section-subtitle">轻一点，暖一点</p>
+        <ul class="different-list">
+          <li class="different-item">
+            <strong>更轻，不重</strong>
+            <p>不做复杂报表、不做企业级功能，只专注「个人记清楚每一笔」。</p>
+          </li>
+          <li class="different-item">
+            <strong>更暖，不冷</strong>
+            <p>界面和文案都像在陪你记账，而不是在填表。有一点「Meow」的陪伴感，但不过度拟人。</p>
+          </li>
+          <li class="different-item">
+            <strong>更日常，不严肃</strong>
+            <p>不强调「理财」「投资」，而是「记清楚、花明白」——贴近真实生活。</p>
+          </li>
+          <li class="different-item">
+            <strong>更克制，不打扰</strong>
+            <p>提醒温柔、功能克制，让你觉得「在用工具」，而不是「被工具管着」。</p>
+          </li>
+        </ul>
+        <blockquote class="different-quote">
+          Meow 是那种你愿意每天打开一下的记账应用——轻、快、治愈。
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="scenarios" id="scenarios" aria-labelledby="scenarios-title">
+      <div class="container">
+        <h2 id="scenarios-title" class="section-title">这些时候，Meow 都在</h2>
+        <p class="section-subtitle">日常、复盘、预算，都够用</p>
+        <ul class="scenario-grid">
+          <li class="scenario-card">
+            <span class="scenario-icon" aria-hidden="true">☕</span>
+            <h3>日常记账</h3>
+            <p>买完咖啡、付完外卖，顺手记一笔，几秒搞定，不积压。</p>
+          </li>
+          <li class="scenario-card">
+            <span class="scenario-icon" aria-hidden="true">📅</span>
+            <h3>月度复盘</h3>
+            <p>月底看一眼图表：钱主要花在哪儿、有没有超支，心里有数再规划下月。</p>
+          </li>
+          <li class="scenario-card">
+            <span class="scenario-icon" aria-hidden="true">🎯</span>
+            <h3>预算控制</h3>
+            <p>设好月度预算，快要超支时收到提醒，少一点「不知道怎么就花超了」的懊悔。</p>
+          </li>
+          <li class="scenario-card">
+            <span class="scenario-icon" aria-hidden="true">🎒</span>
+            <h3>学生党</h3>
+            <p>生活费有限，记一记就知道还能不能剁手，养成习惯不焦虑。</p>
+          </li>
+          <li class="scenario-card">
+            <span class="scenario-icon" aria-hidden="true">💼</span>
+            <h3>上班族</h3>
+            <p>通勤、吃饭、网购分开记，消费结构清晰，存钱目标更容易落地。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="emotion" aria-labelledby="emotion-title">
+      <div class="container">
+        <h2 id="emotion-title" class="section-title">记账也可以很治愈</h2>
+        <p class="section-subtitle">轻松、掌控、不焦虑</p>
+        <p class="emotion-quote">记账不是负担，而是更好生活的开始。</p>
+        <ul class="emotion-grid">
+          <li class="emotion-card">
+            <h3>陪伴感</h3>
+            <p>像有个安静的小助手，不催你、不 judge 你，只帮你把账记清楚。</p>
+          </li>
+          <li class="emotion-card">
+            <h3>轻松感</h3>
+            <p>不用面对冷冰冰的表格，记一笔就轻松一点，没有心理负担。</p>
+          </li>
+          <li class="emotion-card">
+            <h3>掌控感</h3>
+            <p>钱花哪儿、剩多少、趋势如何，都在自己手里，心里更稳。</p>
+          </li>
+          <li class="emotion-card">
+            <h3>治愈感</h3>
+            <p>简洁的界面、温和的提醒，让「记账」从任务变成一种小小的秩序感。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <h2 id="testimonials-title" class="section-title">用过的人怎么说</h2>
+        <ul class="testimonial-list">
+          <li class="testimonial-card">
+            <p class="testimonial-text">以前用表格记过，坚持不下来。Meow 打开就能记，不用想太多，已经记了三个月了。</p>
+            <span class="testimonial-author">— 上班族，上海</span>
+          </li>
+          <li class="testimonial-card">
+            <p class="testimonial-text">界面很舒服，不会一打开就一堆数字压过来。月底看看图表就知道钱花哪儿了，挺安心的。</p>
+            <span class="testimonial-author">— 学生，北京</span>
+          </li>
+          <li class="testimonial-card">
+            <p class="testimonial-text">设了预算之后真的会少乱买，提醒也不会很烦。适合我这种不想搞复杂的人。</p>
+            <span class="testimonial-author">— 自由职业，杭州</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title" class="section-title">常见问题</h2>
+        <p class="section-subtitle">还想了解更多？</p>
+        <dl class="faq-list">
+          <div class="faq-item">
+            <dt><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">Meow 收费吗？</button></dt>
+            <dd id="faq-a1" class="faq-answer" aria-labelledby="faq-q1" hidden>
+              Meow 提供免费版本，满足日常记账、分类、图表和预算提醒。高级功能（如有）会有明确说明，基础使用无需付费。
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">我的数据会上传到服务器吗？</button></dt>
+            <dd id="faq-a2" class="faq-answer" aria-labelledby="faq-q2" hidden>
+              我们优先采用本地存储，你的记账数据主要保存在你的设备上，隐私友好。若使用云端同步（如提供），会单独说明并可由你选择。
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">支持多设备同步吗？</button></dt>
+            <dd id="faq-a3" class="faq-answer" aria-labelledby="faq-q3" hidden>
+              当前版本以单机体验为主；若已支持多端同步，会在应用内或官网明确标注。
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">我不太会记账，用 Meow 会不会很难？</button></dt>
+            <dd id="faq-a4" class="faq-answer" aria-labelledby="faq-q4" hidden>
+              不会。Meow 就是为「不想搞复杂」的人设计的：选分类、填金额即可，没有复杂设置，上手就会。
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">和别的记账 App 比，Meow 有什么不同？</button></dt>
+            <dd id="faq-a5" class="faq-answer" aria-labelledby="faq-q5" hidden>
+              Meow 更轻、更专注个人日常记账，界面简洁治愈，没有复杂报表和理财推销，强调「记清楚、花明白」的轻松体验。
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">可以导出数据吗？</button></dt>
+            <dd id="faq-a6" class="faq-answer" aria-labelledby="faq-q6" hidden>
+              我们支持以常见格式导出你的记账数据，方便备份或迁移，具体入口见应用内「设置」或「数据」相关页面。
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="cta-section" id="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <h2 id="cta-title" class="cta-title">开始你的第一笔</h2>
+        <p class="cta-subtitle">不用填表、不用算公式，记一笔，就轻松一点。</p>
+        <a href="#" class="btn btn-primary btn-lg btn-cta">立即体验 Meow</a>
+        <p class="cta-tagline">记一笔，就轻松一点。—— Meow</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <a href="#" class="logo logo-footer" aria-label="Meow 首页">
+        <span class="logo-icon" aria-hidden="true">🐾</span>
+        <span class="logo-text">Meow</span>
+      </a>
+      <p class="footer-tagline">你的每一笔，都值得被温柔对待。</p>
+      <p class="footer-copy">&copy; Meow. 轻量记账，清晰生活。</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
